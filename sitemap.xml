@@ -6,7 +6,7 @@
   <url><loc>https://proxy302.github.io/proxy-guides/amazon-static-ip-zh/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/android-emulator-proxy/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/android-proxy-settings-zh/</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://proxy302.github.io/proxy-guides/ansible-proxy-zh/</loc></url>
+  <url><loc>https://proxy302.github.io/proxy-guides/ansible-proxy-zh/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/antidetect-browser-home-broadband-ip/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/antidetect-browser-with-residential-ip/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/apt-dnf-proxy-zh/</loc><lastmod>2026-11-22</lastmod></url>
@@ -14,7 +14,7 @@
   <url><loc>https://proxy302.github.io/proxy-guides/best-isp-proxy-for-tiktok/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/best-residential-proxy-for-tiktok/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/bitbrowser-ip-zh/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://proxy302.github.io/proxy-guides/bol-com-seller-static-ip-netherlands/</loc></url>
+  <url><loc>https://proxy302.github.io/proxy-guides/bol-com-seller-static-ip-netherlands/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/buy-overseas-residential-ip-cheaply/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/cargo-rustup-proxy-zh/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/cheap-residential-proxy-providers/</loc><lastmod>2026-11-27</lastmod></url>
@@ -38,15 +38,15 @@
   <url><loc>https://proxy302.github.io/proxy-guides/dual-isp-ip-zh/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/ebay-uk-seller-static-ip/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/electron-app-proxy-auth/</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://proxy302.github.io/proxy-guides/emag-romania-seller-ip-zh/</loc></url>
+  <url><loc>https://proxy302.github.io/proxy-guides/emag-romania-seller-ip-zh/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/err-proxy-connection-failed-zh/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/err-tunnel-connection-failed/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/firefox-proxy-settings-zh/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/fixed-ip-for-api-allowlist/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/git-proxy/</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://proxy302.github.io/proxy-guides/github-actions-self-hosted-runner-proxy/</loc></url>
+  <url><loc>https://proxy302.github.io/proxy-guides/github-actions-self-hosted-runner-proxy/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/go-http-proxy/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://proxy302.github.io/proxy-guides/go-mod-download-proxy-zh/</loc></url>
+  <url><loc>https://proxy302.github.io/proxy-guides/go-mod-download-proxy-zh/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/homebrew-proxy-zh/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/how-to-choose-a-residential-proxy-provider/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/how-to-choose-an-isp-proxy-provider/</loc><lastmod>2026-11-27</lastmod></url>
@@ -58,7 +58,7 @@
   <url><loc>https://proxy302.github.io/proxy-guides/iphone-proxy-settings/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/isp-proxy-vs-residential-proxy/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/java-httpclient-proxy/</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://proxy302.github.io/proxy-guides/jenkins-proxy-settings/</loc></url>
+  <url><loc>https://proxy302.github.io/proxy-guides/jenkins-proxy-settings/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/jetbrains-ide-proxy/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/kaufland-germany-seller-ip-zh/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/kubernetes-pod-egress-proxy/</loc><lastmod>2026-11-23</lastmod></url>
@@ -66,14 +66,14 @@
   <url><loc>https://proxy302.github.io/proxy-guides/macos-proxy-settings-zh/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/maven-gradle-proxy-zh/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/mercado-livre-seller-static-ip-brazil/</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://proxy302.github.io/proxy-guides/mitmproxy-burp-upstream-proxy/</loc></url>
+  <url><loc>https://proxy302.github.io/proxy-guides/mitmproxy-burp-upstream-proxy/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/native-ip-check-zh/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/native-vs-broadcast-ip/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/node-econnreset-proxy/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/nodejs-proxy/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/npm-proxy/</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://proxy302.github.io/proxy-guides/nuget-dotnet-restore-proxy/</loc></url>
-  <url><loc>https://proxy302.github.io/proxy-guides/okhttp-proxy-auth/</loc></url>
+  <url><loc>https://proxy302.github.io/proxy-guides/nuget-dotnet-restore-proxy/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://proxy302.github.io/proxy-guides/okhttp-proxy-auth/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/ollama-pull-proxy-zh/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/php-curl-proxy/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/pip-proxy-zh/</loc><lastmod>2026-11-19</lastmod></url>
@@ -100,10 +100,11 @@
   <url><loc>https://proxy302.github.io/proxy-guides/proxy-ip-location-mismatch-zh/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/proxy-slow-diagnose-zh/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/proxy-ssl-errors/</loc><lastmod>2026-11-19</lastmod></url>
+  <url><loc>https://proxy302.github.io/proxy-guides/proxy302-client-one-browser-per-ip/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/puppeteer-proxy/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/python-requests-proxy/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/python-websocket-proxy/</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://proxy302.github.io/proxy-guides/r-install-packages-proxy-zh/</loc></url>
+  <url><loc>https://proxy302.github.io/proxy-guides/r-install-packages-proxy-zh/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/rakuten-japan-static-ip-zh/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/recheck-ai-subscription-ip-after-renewal/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/residential-ip-recommendation-zh/</loc><lastmod>2026-11-27</lastmod></url>
@@ -113,22 +114,22 @@
   <url><loc>https://proxy302.github.io/proxy-guides/ruby-net-http-proxy/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/rubygems-bundler-proxy-zh/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/rust-reqwest-proxy/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://proxy302.github.io/proxy-guides/scoop-proxy-zh/</loc></url>
+  <url><loc>https://proxy302.github.io/proxy-guides/scoop-proxy-zh/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/scrapy-proxy/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/selenium-proxy/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/shopee-ip-zh/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/site-403-only-through-proxy/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/socks5-vs-http-proxy/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/socks5-vs-http-zh/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://proxy302.github.io/proxy-guides/squid-local-forwarder-auth-proxy/</loc></url>
+  <url><loc>https://proxy302.github.io/proxy-guides/squid-local-forwarder-auth-proxy/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/ssh-through-proxy/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/static-ip-expiry-renew-zh/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/static-residential-ip-for-tiktok/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/static-residential-ip-price/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/static-vs-dynamic-residential-ip-zh/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/sticky-session-zh/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://proxy302.github.io/proxy-guides/swift-urlsession-proxy/</loc></url>
-  <url><loc>https://proxy302.github.io/proxy-guides/team-dual-isp-ip-per-member-zh/</loc></url>
+  <url><loc>https://proxy302.github.io/proxy-guides/swift-urlsession-proxy/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://proxy302.github.io/proxy-guides/team-dual-isp-ip-per-member-zh/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/telegram-desktop-proxy/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/tiktok-native-ip/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/tiktok-static-ip-buy-zh/</loc><lastmod>2026-11-27</lastmod></url>
@@ -142,5 +143,5 @@
   <url><loc>https://proxy302.github.io/proxy-guides/which-ip-for-claude-and-chatgpt/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/windows-proxy-settings-zh/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://proxy302.github.io/proxy-guides/wsl2-proxy-zh/</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://proxy302.github.io/proxy-guides/zalando-partner-germany-ip-zh/</loc></url>
+  <url><loc>https://proxy302.github.io/proxy-guides/zalando-partner-germany-ip-zh/</loc><lastmod>2026-11-27</lastmod></url>
 </urlset>
