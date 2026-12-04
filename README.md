@@ -96,8 +96,6 @@ Proxy302: [https://proxy302.com](https://proxy302.com). Prices: [https://proxy30
 | [How do I run Squid as a local forwarder to a proxy that needs a username and password?](squid-local-forwarder-auth-proxy/README.md) | Add cache_peer HOST parent PORT 0 no-query no-digest default login=USER:PASS and never_direct allow all, then point programs at Squid on 127.0.0.1:3128 with no credentials; the upstream must be HTTP. |
 | [How do I set a proxy with a username and password in Jenkins?](jenkins-proxy-settings/README.md) | Manage Jenkins, System, HTTP Proxy Configuration (plugin manager Advanced before 2.435) covers update center, plugins and tool installers; build steps need https_proxy/http_proxy, best injected with withCredentials. |
 
-*Black Friday, 24 November to 4 December 2026 (UTC+8): from the second IP, the AI subscription ISP costs 12 PTC (Claude tier), 8 PTC (GPT/Grok tier) and 6 PTC (Gemini tier) per 30 days, and the first IP stays at half the regular price. Prices elsewhere on this page are the regular prices; [pricing](https://proxy302.com/pricing/) shows what applies on the day.*<!-- bf2026 -->
-
 ## 中文说明
 
 这里是 Proxy302 官方维护的代理 IP 使用指南，面向要买、要用代理 IP 的人：动态住宅、静态住宅（ISP）和数据中心。我们是服务商，不是中立评测方；文中只在相关处提到 Proxy302。每篇指南第一段直接回答问题，后面是步骤、表格和常见问题，前五篇有英文和中文两个文件，之后的按提问的语言只写一种。

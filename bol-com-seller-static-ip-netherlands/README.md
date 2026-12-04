@@ -31,8 +31,6 @@ bol also warns that an administrator can change how the shop appears, including 
 | Longer terms, fewer renewals | Static ISP IP for 60 or 90 days | $15.98, $23.97 |
 | Logged-out checks of search results and competing offers on bol.com | Rotating residential | $1.50/GB; prepaid 100 GB $1.35/GB |
 
-Black Friday, 24 November to 4 December 2026 (UTC+8): static ISP 60 days $14.00 and 90 days $18.00; 1 to 30 days unchanged. <!-- bf2026 -->
-
 Rotating residential changes address between connections, so never sign in to the seller account through it. Prepaid traffic does not expire.
 
 ## Setting it up
